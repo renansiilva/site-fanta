@@ -159,7 +159,7 @@ body::-webkit-scrollbar{
 /* Section Three */
 .three{
     display: flex;
-    allign-items: center;
+    align-items: center;
     justify-content: center;
     height: 100vh;
     gap: 5vw;
