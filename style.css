@@ -1,8 +1,19 @@
+@font-face{
+    font-family: 'Product Sans';
+    src: url('FONTS/Product\ Sans\ Bold.ttf');
+}
+
+@font-face{
+    font-family: 'Product Sans B';
+    src: url('FONTS/Product\ Sans\ Regular.ttf');
+}
+
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
+    font-family: 'Product Sans';
 }
 
 html,body {
